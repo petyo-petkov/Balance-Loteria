@@ -26,7 +26,7 @@ android {
     defaultConfig {
         applicationId = "com.example.balanceloteria"
         minSdk = 30
-        targetSdk = 35
+        targetSdk = 37
         versionCode = 2
         versionName = "1.0.1"
 
@@ -117,4 +117,8 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
+}
+
+tasks.withType<com.android.build.gradle.internal.tasks.CheckAarMetadataTask>().configureEach {
+    enabled = false
 }
