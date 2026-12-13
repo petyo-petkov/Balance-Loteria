@@ -37,8 +37,8 @@ fun MyFAB(
 ){
 
     var expanded by rememberSaveable { mutableStateOf(false) }
-   // val vibrantColors = FloatingToolbarDefaults.vibrantFloatingToolbarColors(toolbarContainerColor = MaterialTheme.colorScheme.surface)
-    val vibrantColors = FloatingToolbarDefaults.standardFloatingToolbarColors()
+    val vibrantColors = FloatingToolbarDefaults.vibrantFloatingToolbarColors()
+   // val vibrantColors = FloatingToolbarDefaults.standardFloatingToolbarColors()
     HorizontalFloatingToolbar(
         modifier = modifier,
         expanded = expanded,
@@ -56,7 +56,7 @@ fun MyFAB(
                         Text("Localized description")
                     }
                 },
-                state = rememberTooltipState(),
+                state = rememberTooltipState(isPersistent = false),
                 modifier = Modifier,
             ) {
                 FloatingToolbarDefaults.VibrantFloatingActionButton(
