@@ -2,6 +2,17 @@ package com.example.pruebas.data.network.webView
 
 import android.util.Log
 import android.webkit.WebView
+import com.example.pruebas.data.network.GET_JACKPOT
+import com.example.pruebas.data.network.GET_PROXIMOS_LNAC
+import com.example.pruebas.data.network.GET_ULTIMOS_CELEBRADOS_BONO
+import com.example.pruebas.data.network.GET_ULTIMOS_CELEBRADOS_EDMS
+import com.example.pruebas.data.network.GET_ULTIMOS_CELEBRADOS_ELGR
+import com.example.pruebas.data.network.GET_ULTIMOS_CELEBRADOS_EMIL
+import com.example.pruebas.data.network.GET_ULTIMOS_CELEBRADOS_LAPR
+import com.example.pruebas.data.network.GET_ULTIMOS_CELEBRADOS_LNAC
+import com.example.pruebas.data.network.urlPremioLNACPorNumero
+import com.example.pruebas.data.network.urlProximosForGame
+import com.example.pruebas.data.network.urlUltimosTresMeses
 import com.example.pruebas.data.network.webView.urlsGetPremio.urlPremioBONO
 import com.example.pruebas.data.network.webView.urlsGetPremio.urlPremioEDMS
 import com.example.pruebas.data.network.webView.urlsGetPremio.urlPremioELGR

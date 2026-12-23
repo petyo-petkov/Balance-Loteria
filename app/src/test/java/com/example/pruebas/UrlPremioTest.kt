@@ -1,8 +1,8 @@
 package com.example.pruebas
 
 import com.example.pruebas.data.network.webView.multiplesSorteos
-import com.example.pruebas.data.network.webView.urlProximosForGame
-import com.example.pruebas.data.network.webView.urlPremioLNACPorNumero
+import com.example.pruebas.data.network.urlProximosForGame
+import com.example.pruebas.data.network.urlPremioLNACPorNumero
 import com.example.pruebas.data.network.webView.urlsGetPremio.formatNumbersString
 import com.example.pruebas.data.network.webView.urlsGetPremio.transformListToParams
 import com.example.pruebas.data.network.webView.urlsGetPremio.urlPremioBONO
